@@ -1,0 +1,15 @@
+Name: Screens
+Type: ScreensCategoryFolder
+Children:
+- Name: Main
+  Id: g=11b8898158cd4249112a643438a9db08
+  Supertype: Screen
+  ReferenceType: HasComponent
+- Name: M1
+  Id: g=1807ca27ca050b0d74d955d561d87b6b
+  Supertype: Screen
+  ReferenceType: HasComponent
+- Name: M2
+  Id: g=cb0dacb24400e530073068e6cf63eeae
+  Supertype: Screen
+  ReferenceType: HasComponent
