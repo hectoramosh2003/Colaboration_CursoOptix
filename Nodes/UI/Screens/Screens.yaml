@@ -5,6 +5,15 @@ Children:
   Id: g=11b8898158cd4249112a643438a9db08
   Supertype: Screen
   ReferenceType: HasComponent
+  Children:
+  - Name: Label1
+    Type: Label
+    Children:
+    - Name: Text
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"LocaleId":"en-US","Text":"Label1"}
 - Name: M1
   Id: g=1807ca27ca050b0d74d955d561d87b6b
   Supertype: Screen
